@@ -1,0 +1,80 @@
+{
+    "menu": [
+        {
+            "titre": "Accueil", 
+            "lien": "#accueil"
+        },
+        {
+            "titre": "Services", 
+            "lien": "#services"
+        },
+        {
+            "titre": "Tarifs", 
+            "lien": "#tarifs"
+        },
+        {
+            "titre": "Contact", 
+            "lien": "#contact"
+        }
+    ],
+    "services": [
+        {
+            "picto": "castle.svg",
+            "titre": "Immobilier",
+            "soustitre": "Recherche de ch\u00e2teau",
+            "texte": "Vous r\u00eavez du calme de la For\u00eat Noire ? Des falaises de Santorin ? Nous vous aidons \u00e0 localiser et acqu\u00e9rir le ch\u00e2teau de vos r\u00eaves."
+        },
+        {
+            "picto": "teeth.svg",
+            "titre": "Sant\u00e9",
+            "soustitre": "Maintenance bucco-dentaire",
+            "texte": "Affut\u00e9es, brillantes et robustes, vos canines sont vos meilleures alli\u00e9es. Nous vous aidons \u00e0 les maintenir en pleine forme."
+        },
+        {
+            "picto": "tombstone.svg",
+            "titre": "Maintenance",
+            "soustitre": "Entretien de pierre tombale",
+            "texte": "Quand on est mort depuis plusieurs si\u00e8cles, difficile de trouver des membres de la famille pour entretenir le mausol\u00e9e.Nous prenons en charge la maintenance de vos monuments fun\u00e9raires."
+        },
+        {
+            "picto": "chest.svg",
+            "titre": "Finances",
+            "soustitre": "Gestion de patrimoine",
+            "texte": "Apr\u00e8s des si\u00e8cles d'existence, vos livrets d'\u00e9pargne d\u00e9bordent ? Nos sp\u00e9cialistes de la gestion de patrimoine vous organisent un portefeuille d'actions \u00e0 l'\u00e9preuve du temps."
+        },
+        {
+            "picto": "vampire.svg",
+            "titre": "Beaut\u00e9",
+            "soustitre": "Services cosm\u00e9tiques",
+            "texte": "Prendre soin de soi sans jamais voir son reflet peut s'av\u00e9rer un challenge. Offrez-vous la beaut\u00e9 \u00e9ternelle gr\u00e2ce \u00e0 notre \u00e9quipe d'experts."
+        },
+        {
+            "picto": "dating.svg",
+            "titre": "Vie sentimentale",
+            "soustitre": "Agence de rencontres",
+            "texte": "Des si\u00e8cles de connaissance et d'exp\u00e9rience, \u00e7a n'est pas simple \u00e0 mettre en valeur dans une bio Tinder. Utilisez notre service de rencontre exclusif et prenez votre temps."
+        }
+    ],
+    "tarifs": [
+        {
+            "nom": "d\u00e9cennal",
+            "prix": "500K \u20ac",
+            "duree": "\/10 ans"
+        },
+        {
+            "nom": "S\u00e9culaire",
+            "prix": "4.5M \u20ac",
+            "duree": "\/100 ans"
+        },
+        {
+            "nom": "mill\u00e9naire",
+            "prix": "40M \u20ac",
+            "duree": "\/1000 ans"
+        },
+        {
+            "nom": "\u00e9ternel",
+            "prix": "42MD \u20ac",
+            "duree": "pour l'\u00e9ternit\u00e9"
+        }
+    ]
+}

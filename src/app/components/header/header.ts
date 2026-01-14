@@ -1,0 +1,17 @@
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-header',
+  imports: [],
+  templateUrl: './header.html',
+  styleUrl: './header.scss',
+})
+export class Header {
+  imageClass: string = "mx-auto";
+  ngOnMouseOver() {
+    this.imageClass += " hovered";
+  }
+  ngOnMouseLeave() {
+    this.imageClass = "mx-auto";
+  }
+}

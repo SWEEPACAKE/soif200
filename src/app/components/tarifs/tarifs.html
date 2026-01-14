@@ -1,0 +1,19 @@
+<div id="tarifs">
+    <div class="container text-center">
+        <h2 class="text-white text-uppercase text-center">Nos tarifs</h2>
+        <div class="row">
+            @for(tarif of tarifs; track tarif.id) {
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h4 class="text-white text-uppercase">{{ tarif.nom }}</h4>
+                    <strong class="text-white prix">
+                        {{ tarif.prix }}
+                    </strong>
+                    <p class="text-white duree text-uppercase">{{ tarif.duree }}</p>
+                </div>
+            }
+        </div>
+        <div class="contain_image">
+            <img src="vampire-bat.svg"/>
+        </div>
+    </div>
+</div>

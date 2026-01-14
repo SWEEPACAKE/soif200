@@ -1,0 +1,29 @@
+.tombstone_background {
+      background-image: var(--background-gradient), url("../../../../public/cemetery.jpeg");
+      background-size: cover;
+      height: 100vh;
+      width: 100%;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      .container_image {
+        height: 300px;
+        img {
+          width: 270px;
+          transition: width, 0.3s ease;
+          &.hovered {
+            width: 300px;
+          }
+        }
+      }
+      h1 {
+        font-weight: bold;
+        font-size: 45px;
+        margin: 30px;
+      }
+      h2 {
+        margin-top: 50px;
+      }
+}

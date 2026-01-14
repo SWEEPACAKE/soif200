@@ -1,0 +1,15 @@
+<div id="footer">
+    <div class="container text-center">
+        <img src="vampire-bat.svg" class="mx-auto"/>
+        <p class="text-white">Copyright - Les dieux du code</p>
+        <ul class="navbar mb-0 mx-auto d-flex justify-content-between list-unstyled">
+            @for(menuItem of liens; track menuItem.id) {
+                <li class="nav-item" >
+                    <a class="nav-link text-white text-uppercase" [href]="menuItem.lien">
+                        {{ menuItem.titre }}
+                    </a>
+                </li>
+            }
+        </ul>
+    </div>
+</div>

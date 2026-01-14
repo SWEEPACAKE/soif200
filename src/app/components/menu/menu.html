@@ -1,0 +1,15 @@
+<nav>
+    <div class="container text-center">
+        <img src="vampire-bat.svg" class="mx-auto"/>
+        <h1 class="text-white">SOIF 200</h1>
+        <ul class="navbar mb-0 mx-auto d-flex justify-content-between list-unstyled">
+            @for(monLien of liens; track monLien.titre) {
+                <li class="nav-item" >
+                    <a class="nav-link text-white text-uppercase" [href]="monLien.lien">
+                        {{ monLien.titre }}
+                    </a>
+                </li>
+            }
+        </ul>
+    </div>
+</nav>

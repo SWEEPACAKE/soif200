@@ -1,0 +1,21 @@
+
+#contact {
+    background: var(--background-gradient2);
+    height: 420px;
+    .container {
+        max-width: 1080px;
+        h2 {
+            font-weight: bold;
+            margin-bottom: 80px;
+        }
+        img {
+            width: 100px;
+            margin: 0 25px;
+            transition: width, 0.3s ease;
+        }
+    }
+}
+
+
+
+

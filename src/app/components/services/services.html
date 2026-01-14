@@ -1,0 +1,21 @@
+<div id="services">
+    <div class="container">
+        <h2 class="text-white text-center text-uppercase">Nos services</h2>
+        <div class="row">
+            @for(monService of services; track monService.titre) {
+                <div class="col-12 col-md-6 col-lg-4 my-4 text-center item">
+                    <img [src]="monService.picto" class="img-fluid"/>
+                    <h3 class="text-white text-uppercase">
+                        {{ monService.titre }}
+                    </h3>
+                    <h4 class="text-white text-uppercase">
+                        {{ monService.soustitre }}
+                    </h4>
+                    <p class="text-white">
+                        {{ monService.texte }}
+                    </p>
+                </div>
+            }
+        </div>
+    </div>
+</div>

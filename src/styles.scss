@@ -1,0 +1,44 @@
+:root {
+    --white: rgba(255, 255, 255, 1);
+    --black: rgba(0, 0, 0, 1);
+    --skobeloff: rgba(0, 100, 102, 1);
+    --midnight-green-eagle-green: rgba(11, 82, 91, 1);
+    --charcoal: rgba(27, 58, 75, 1);
+    --space-cadet: rgba(39, 38, 64, 1);
+    --palatinate-purple: rgba(77, 25, 77, 1);
+
+    --background-gradient : linear-gradient(to bottom, rgba(27, 58, 75, 0.9), rgba(39, 38, 64, 0.9), rgba(77, 25, 77, 0.9));
+    --background-gradient2 : linear-gradient(to bottom, rgba(77, 25, 77, 1), rgba(39, 38, 64, 1), rgba(27, 58, 75, 1));
+    --background-gradient3 : linear-gradient(to bottom, rgba(27, 58, 75, 1), rgba(39, 38, 64, 1), rgba(77, 25, 77, 1));
+}
+body {
+    font-family: 'Montserrat', sans-serif,
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+@keyframes rotate {
+    0% {
+        transform: rotate(0);
+    }
+
+    25% {
+        transform: rotate(15deg);
+    }
+
+    75% {
+        transform: rotate(-15deg);
+    }
+
+}
