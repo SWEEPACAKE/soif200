@@ -9,6 +9,9 @@ import { Tarifs } from './components/tarifs/tarifs';
 import { Contact } from "./components/contact/contact";
 import { Footer } from "./components/footer/footer";
 
+// Ancien import des données depuis fichier JSON
+import * as jsonData from './assets/data.json';
+
 // Import des services
 import { DataService } from './data-service';
 
