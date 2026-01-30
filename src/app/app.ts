@@ -1,5 +1,5 @@
 // Imports dans le moteur d'angular
-import { Component, ChangeDetectorRef } from '@angular/core';
+import { Component, signal } from '@angular/core';
 
 // Import des composants custom
 import { Menu } from './components/menu/menu';
@@ -24,22 +24,22 @@ import { DataService } from './data-service';
 export class App {
   title: string = 'soif200';
 
-  dataMenu: any[] = [];
-  dataServices: any[] = [];
-  dataTarifs: any[] = [];
+  dataMenu = signal<any>([]);
+  dataServices = signal<any>([]);
+  dataTarifs = signal<any>([]);
 
-  constructor(private data: DataService, private cdr: ChangeDetectorRef) {
+  constructor(private data: DataService) {
     this.data.getJsonData().subscribe({
       next: (response) => {
         let result = JSON.parse(response);
         // Assignation des valeurs directement avec la clé du tableau JSON
         // Plutôt qu'un push pour qu'Angular détecte bien le changement.
-        this.dataMenu = result.menu;
-        this.dataServices = result.services;
-        this.dataTarifs = result.tarifs;
+        this.dataMenu.set(result.menu);
+        this.dataServices.set(result.services);
+        this.dataTarifs.set(result.tarifs);
 
-        // On déclenche le ChangeDetectorRef à la main pour qu'il relise les données et détecte les changements.
-        this.cdr.detectChanges();
+        // On déclenchait le ChangeDetectorRef à la main pour qu'il relise les données et détecte les changements.
+        // this.cdr.detectChanges();
       },
       // Si on a eu une erreur lors de la requête HTTP, on log l'erreur en console
       error: (err) => {
